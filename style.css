@@ -1,0 +1,131 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.backgroundimage{
+    background-image: url("media/coffee_background.jpg");
+    background-position: center;
+    background-repeat: no-repeat ;
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    z-index: -1;
+    opacity: 0.8;
+
+}
+header{
+    border-bottom: 2px solid black;
+    display: flex;
+}
+.icon img{
+   height: 50px;
+   margin-left: 190px;
+   margin-top: 5px;
+}
+.nav{
+     margin-left:80px ;
+     display: flex;
+}
+.navlist{
+    align-items: center;
+    display: flex;
+    gap: 45px;
+}
+.nav li{
+    list-style: none;
+}
+.right_part{
+    margin-left: 150px;
+    margin-right: 100px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.credit_application{
+    display: flex;
+    gap: 10px;
+}
+.fa fa-pencil-square-o{
+    font-size: xx-large;
+}
+.right{
+    display: flex;
+    gap: 20px;
+    font-size: xx-large;
+}
+.heading{
+    margin-left: 180px;
+    font-size: 100px;
+}
+.main-hero{
+    margin-left: 180px;
+    display: flex;
+    gap: 10px;
+    padding-top: 30px;
+}
+.service{
+     height: 300px;
+     width: 300px;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     border-radius: 15px;
+     backdrop-filter: blur(20px);
+}
+.processing{
+    height: 300px;
+    width: 300px;
+    border-radius: 15px;
+    backdrop-filter: blur(20px);
+    display: flex;
+    justify-content: center;
+     align-items: center;
+}
+.agriculture{
+    height: 300px;
+    width: 300px;
+    border-radius: 15px;
+    backdrop-filter: blur(20px);
+    display: flex;
+    justify-content: center;
+     align-items: center;
+}
+.service p{
+    display: none;
+}
+.processing p{
+    display: none;
+}
+.agriculture p{
+    display: none;
+}
+.service:hover{
+    background-color: rgb(243, 191, 155);
+    
+}
+.processing:hover{
+    background-color:rgb(243, 191, 155);
+}
+.agriculture:hover{
+    background-color: rgb(243, 191, 155);
+}
+.service:hover p{
+    display: block;
+}
+.agriculture:hover p{
+    display: block;
+}
+.processing:hover p{
+    display: block;
+}
+.service:hover h1{
+    display: none;
+}
+.processing:hover h1{
+    display: none;
+}
+.agriculture:hover h1{
+    display: none;
+}
